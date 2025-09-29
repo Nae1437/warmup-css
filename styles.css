@@ -1,0 +1,30 @@
+.semesters-list {
+    list-style-type: none;
+color:hsl(0, 50%, 50%);
+font-family: sans-serif;
+}
+
+
+.semester {
+    font-weight: normal;
+    border-style: solid;
+    border-color: #000;
+    border-width: 10px;
+    padding: 10px;
+    margin bottom: 30px;
+    background color: #ddd;
+}
+
+.semester-heading {
+    font-weight: normal;
+    margin: 0px;
+    margin-bottom: 10px;
+    border-width: 2px;
+    border-bottom: dotted;
+    border-bottom:color(#444)
+    border-bottom-width: 4px
+}
+
+.semester-class-list {
+    list-style-type: none;
+}
